@@ -1,4 +1,4 @@
-# Welcome to to Hishaam's Adventure Game wiki!
+# Welcome to Hishaam's Adventure Game wiki!
 
 ## **Adventure Game Requirements**
 
