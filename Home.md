@@ -27,6 +27,7 @@ The game takes inspiration from classic choose your own adventure books.
 
 ## **Adventure Game End**
 ![image](https://user-images.githubusercontent.com/114756188/208149860-0936c740-725a-4d64-8095-79dad81ad9e1.png)
+
 (One of the many endings, in this case a negative one. Work in progress, not final design.)
 
 
