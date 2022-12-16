@@ -1,6 +1,6 @@
-#Welcome to the Game wiki!
+# Welcome to to Hishaam's Adventure Game wiki!
 
-# **Adventure Game Requirements**
+## **Adventure Game Requirements**
 
 The game will be developed by me, Hishaam Mehmood. I will be using java as my chosen language.
 
